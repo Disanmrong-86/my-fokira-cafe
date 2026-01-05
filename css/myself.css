@@ -1,0 +1,20 @@
+#my{
+    background-color: beige;
+    border:20px solid rgb(8, 1, 15);
+    background-image: url('london.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 5px;
+    box-shadow: 20px 20px 5px greenyellow;
+    background-size: cover;
+}
+.me{background-color: rgb(129, 129, 11);
+    border:10px solid rgb(165, 110, 219);
+    background-image: url('a\ bird.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+    box-shadow: -20px 20px 3px greenyellow;
+    background-size: cover;
+
+}

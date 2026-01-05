@@ -1,0 +1,16 @@
+.Article{
+    border:10px solid black;
+    background-color: darkkhaki;
+    margin:20px;
+    width:300px;
+    box-shadow: -20px 20px 5px gray;
+}
+
+.header{
+    height:500px;
+    background-color: rgb(121, 114, 105);
+    background-image: url('../images/a\ bird.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center ;
+}

@@ -1,0 +1,22 @@
+.Blog{
+    background-color: aqua;
+}
+h2{
+    text-decoration: underline;
+}
+#second-blog{
+    background-color: rgb(53, 144, 30);
+    /* display:none ; */
+    /* visibility: hidden; */
+
+}
+#check{
+    color:red;
+    border:2px solid brown;
+    margin: 10px;
+    padding:30px;
+    display: inline-block;
+}
+li{
+    display: inline;
+}
